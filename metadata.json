@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sổ Tay Học Tập — Theo Dõi Tiến Độ Cá Nhân",
+  "description": "Bảng điều khiển cá nhân giúp sinh viên quản lý hồ sơ, điểm số môn học, mục tiêu học tập và kế hoạch ôn tập theo từng tuần.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
